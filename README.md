@@ -1,1 +1,1 @@
-# role-dice using python
+# Simple role dice (1-6) using python
